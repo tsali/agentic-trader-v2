@@ -2,6 +2,15 @@
 
 One entry per week, written by a script from the desk's own snapshot, state file and decision log every Saturday morning. Week return is NAV per unit, so deposits do not count. SPY is the price change of the shadow benchmark over the same week.
 
+## Week ending 2026-12-18
+
+- Account value: $1,432.91 (contributed $1,450.00)
+- Week return (NAV, time-weighted): +1.59%. SPY: +3.11%. Desk vs SPY: -1.52 points
+- Shadow SPY: $1,426.85, desk $6.06 ahead
+- Trades this week (2):
+  - 2026-12-15 BUY QQQ $36.00 (base)
+  - 2026-12-15 BUY SGOV $63.00 (cash)
+
 ## Week ending 2026-12-11
 
 - Account value: $1,310.42 (contributed $1,350.00)

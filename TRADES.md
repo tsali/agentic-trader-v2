@@ -2,7 +2,7 @@
 
 Every filled V2 and V3 buy and sell, generated from the desk's decision log (no-op runs and dry runs are left out). Deposits are listed separately and are never counted as profit. Blank cells mean the log did not record that field.
 
-- Filled trades: **17** (11 buys, 6 sells)
+- Filled trades: **19** (13 buys, 6 sells)
 - Closed round trips with a recorded result: **6**, winners **0**, realized total **-$29.33**
 - SGOV buys are cash parked in a T-bill ETF, not a market bet.
 
@@ -25,10 +25,12 @@ Every filled V2 and V3 buy and sell, generated from the desk's decision log (no-
 | 2026-12-10 | V3 | SGOV | BUY | 1.810829 | 100.51 | $182.00 | cash | settled XLF proceeds -> T-bills | open |
 | 2026-12-10 | V3 | XLV | SELL | 1.509637 | 179.60 | $271.13 | tactical | CLOSE SELL tactical #1 trend break: XLV 179.60 below 50d ~179.93 at 15:30 ET (rule: close below 50d) | realized -$8.88 (-3.2%) |
 | 2026-12-11 | V3 | SGOV | BUY | 2.705121 | 100.55 | $272.00 | cash | settled XLV proceeds -> T-bills | open |
+| 2026-12-15 | V3 | QQQ | BUY | 0.05652 | 636.94 | $36.00 | base | AGGRESSIVE base 30% in QQQ (~$423 of $1409), long-term anchor | open |
+| 2026-12-15 | V3 | SGOV | BUY | 0.62646 | 100.56 | $63.00 | cash | no tactical ETF eligible on 12/14 closes (all below 50d or 50d falling | open |
 
 ## Deposits
 
-Total contributed: **$1,350.00**. Each deposit buys fund-style units at that day's NAV, so new money never shows up as a gain.
+Total contributed: **$1,450.00**. Each deposit buys fund-style units at that day's NAV, so new money never shows up as a gain.
 
 | Date | Amount | Note |
 |------|--------|------|
@@ -37,3 +39,4 @@ Total contributed: **$1,350.00**. Each deposit buys fund-style units at that day
 | 2026-11-19 | $100.00 | auto-deposit (first of re-setup schedule) |
 | 2026-12-01 | $100.00 | auto-deposit 12/1 (pending_deposits 100, credited to buying power) |
 | 2026-12-04 | $1,000.00 | The operator lump sum (pending_deposits 1000, credited to buying power 12/4) |
+| 2026-12-15 | $100.00 | auto-deposit 12/15 (pending_deposits 100, credited to buying power) |

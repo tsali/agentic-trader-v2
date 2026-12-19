@@ -49,16 +49,16 @@ The full rulebook the agent runs on is **[STRATEGY.md](STRATEGY.md)**, with the 
 <!-- STATUS:START -->
 | | |
 |---|---|
-| As of | 2026-12-11 16:05 ET (last desk run that wrote the snapshot) |
+| As of | 2026-12-18 16:05 ET (last desk run that wrote the snapshot) |
 | Rulebook | V3 (2026-12-04), aggressive profile |
-| Total value | $1,310.42 |
-| Contributed | $1,350.00 (deposits, never counted as profit) |
-| Value vs contributed | -$39.58 (-2.93%) |
-| NAV per unit | 0.8834 (started at 1.0000 on 2026-10-24), time-weighted return -11.66% |
-| Shadow SPY | $1,283.09: the desk's value on 2026-12-04 plus every later deposit, all bought into SPY. Desk is $27.33 ahead |
-| QQQ since V2 start | -9.09% (from 704.39 on 2026-10-23) |
-| Drawdown check | NAV is 98.3% of its peak (breaker trips below 75%) |
-| Holdings | QQQ $388.72 (base), SGOV $908.27 (cash), cash $13.48 |
+| Total value | $1,432.91 |
+| Contributed | $1,450.00 (deposits, never counted as profit) |
+| Value vs contributed | -$17.09 (-1.18%) |
+| NAV per unit | 0.8975 (started at 1.0000 on 2026-10-24), time-weighted return -10.25% |
+| Shadow SPY | $1,426.85: the desk's value on 2026-12-04 plus every later deposit, all bought into SPY. Desk is $6.06 ahead |
+| QQQ since V2 start | -3.77% (from 704.39 on 2026-10-23) |
+| Drawdown check | NAV is 99.8% of its peak (breaker trips below 75%) |
+| Holdings | QQQ $449.74 (base), SGOV $968.75 (cash), cash $14.48 |
 | Mode | LIVE, real money |
 <!-- STATUS:END -->
 

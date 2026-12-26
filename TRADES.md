@@ -2,8 +2,8 @@
 
 Every filled V2 and V3 buy and sell, generated from the desk's decision log (no-op runs and dry runs are left out). Deposits are listed separately and are never counted as profit. Blank cells mean the log did not record that field.
 
-- Filled trades: **19** (13 buys, 6 sells)
-- Closed round trips with a recorded result: **6**, winners **0**, realized total **-$29.33**
+- Filled trades: **22** (15 buys, 7 sells)
+- Closed round trips with a recorded result: **7**, winners **0**, realized total **-$29.62**
 - SGOV buys are cash parked in a T-bill ETF, not a market bet.
 
 | Date | Rulebook | Ticker | Side | Qty | Price | Amount | Sleeve | Reason | Outcome |
@@ -19,7 +19,7 @@ Every filled V2 and V3 buy and sell, generated from the desk's decision log (no-
 | 2026-12-04 | V3 | XLV | BUY | 1.509637 | 185.48 | $280.01 | tactical | top dual-momentum score 17.6 vs SGOV 2.2, above rising 50d 178.8, +0.7% vs 20d | sold, see sell row |
 | 2026-12-04 | V3 | XLF | BUY | 3.272631 | 56.84 | $186.02 | tactical | score 5.1 > SGOV 2.2, above rising 50d 56.0, -0.4% vs 20d (XLE #2 score but below falling 50d, ineligible) | sold, see sell row |
 | 2026-12-04 | V3 | QQQ | BUY | 0.106523 | 657.14 | $70.00 | base | AGGRESSIVE base 30% in QQQ, completes migration target (~$399 of $1332) | open |
-| 2026-12-04 | V3 | SGOV | BUY | 4 | 100.46 | $401.84 | cash | satellite sleeve (35%) unfilled: screen of DY/AEIS/FN/ACLS/MOD/KLIC/FORM/AOSL found none with rising 20d+50d and >1M avg vol, and QQQ -2.2% today | open |
+| 2026-12-04 | V3 | SGOV | BUY | 2 | 100.46 | $200.92 | cash | satellite sleeve (35%) unfilled: screen of DY/AEIS/FN/ACLS/MOD/KLIC/FORM/AOSL found none with rising 20d+50d and >1M avg vol, and QQQ -2.2% today | open |
 | 2026-12-07 | V3 | SGOV | BUY | 0.517535 | 100.48 | $52.00 | cash | leftover cash from 12/4 build -> T-bills, keep ~$13.60 buffer | open |
 | 2026-12-09 | V3 | XLF | SELL | 3.272631 | 55.84 | $182.75 | tactical | CLOSE SELL tactical #2 trend break: XLF 55.84 below 50d ~56.10 at 15:30 ET (rule: close below 50d) | realized -$3.27 (-1.76%) |
 | 2026-12-10 | V3 | SGOV | BUY | 1.810829 | 100.51 | $182.00 | cash | settled XLF proceeds -> T-bills | open |
@@ -27,6 +27,9 @@ Every filled V2 and V3 buy and sell, generated from the desk's decision log (no-
 | 2026-12-11 | V3 | SGOV | BUY | 2.705121 | 100.55 | $272.00 | cash | settled XLV proceeds -> T-bills | open |
 | 2026-12-15 | V3 | QQQ | BUY | 0.05652 | 636.94 | $36.00 | base | AGGRESSIVE base 30% in QQQ (~$423 of $1409), long-term anchor | open |
 | 2026-12-15 | V3 | SGOV | BUY | 0.62646 | 100.56 | $63.00 | cash | no tactical ETF eligible on 12/14 closes (all below 50d or 50d falling | open |
+| 2026-12-23 | V3 | SGOV | SELL | 2 | 100.31 | $200.63 | cash | MIDDAY SELL 2 SGOV (limit 100.31, filled 100.315, $200.63, settles 12/24), FIFO from row 1423 @100.46: free cash for a possible 1-share AVAV... | realized -$0.29 (-0.14%) |
+| 2026-12-24 | V3 | AVAV | BUY | 1 | 135.64 | $135.64 | sat | 12/8 earnings beat (EPS 0.89 vs 0.43 est) + raised FY27 outlook + $2B backlog | open |
+| 2026-12-24 | V3 | SGOV | BUY | 0.823977 | 100.37 | $82.70 | cash | cash parking | open |
 
 ## Deposits
 

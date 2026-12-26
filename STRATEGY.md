@@ -55,7 +55,7 @@ When a sleeve is off or can't be filled, its share goes to SGOV, never idle cash
 - LIVE: review_equity_order first, then place_equity_order. ETFs (SPY, SGOV, tactical): market orders are fine in the first 2 hours after 9:45 ET; otherwise use a limit at the current ask. Satellites: limit at or near the ask, never chase more than 0.3% above it.
 - No orders in the first 15 minutes after the open or the last 15 minutes before the close.
 - CASH ACCOUNT: only spend SETTLED buying power (get_portfolio buying_power, get_accounts unsettled_funds). Never buy with unsettled proceeds. If a rotation needs unsettled money, do the sells today and the buys after settlement.
-- WASH SALE: after selling a ticker at a loss, don't rebuy it for 31 days (track wash_sale in state). For tactical, use the next-ranked ETF instead.
+- WASH SALE: after selling a ticker at a loss, don't rebuy it for 31 days (track wash_sale in state). For tactical, use the next-ranked ETF instead. EXCEPTION (the operator, 2026-12-24): SGOV is exempt, because it behaves like cash. Sell and rebuy it freely; just log any small loss that gets deferred. The exemption is for SGOV only.
 - SANITY CAPS: no single order over 25% of total_value. At total_value >= $25,000, any single order over $2,500 needs the operator's OK: TG the proposal and wait for the next run.
 - IMMEDIATELY insert or update the decisions row in that same run. Never leave a fill untracked.
 
